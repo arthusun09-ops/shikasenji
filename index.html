@@ -2077,7 +2077,7 @@ const VLOG_UP = '2026-12-09T16:55';
   el.innerHTML = `<span><b>更新</b>　${f(u)} ${u.getUTCHours()}:${String(u.getUTCMinutes()).padStart(2,'0')}</span><span><i>つぎの更新</i>　${f(nx[0])} ${nx[2]}</span>`;
 })();
 // 配信日記を最後に更新した時刻（日本時間）。日記を載せるたびに書きかえる。つぎの予定は毎日 午前11時ごろ
-const DIARY_UP = '2026-12-09T09:10';
+const DIARY_UP = '2026-12-10T09:15';
 (() => { const el = document.getElementById('diary-up'); if(!el) return;
   const jst = d => new Date(d.getTime() + 9 * 3600e3), f = d => `${d.getUTCMonth()+1}/${d.getUTCDate()}`;
   const up = new Date(DIARY_UP + ':00+09:00'), u = jst(up), n = jst(new Date());
@@ -2086,6 +2086,12 @@ const DIARY_UP = '2026-12-09T09:10';
   el.innerHTML = `<span><b>更新</b>　${f(u)} ${u.getUTCHours()}:${String(u.getUTCMinutes()).padStart(2,'0')}</span><span><i>つぎの更新</i>　${f(next)} 午前11時ごろ</span>`;
 })();
 const DIARY = [
+ {date:'2026-12-08', v:'m8ztiMF0Nyg',
+  guests:["ありひろ", "kmkr5222", "超めっちゃスーパーマキマ", "tirol_3266", "純粋なかきんせいじん", "K.A", "名無し", "LUNAPastel", "誤字たん", "お4りKING", "JUN", "ひろっちch", "弥勒-ミロク", "イノゴク少尉", "キャベツロール", "sh4d0w-00", "ぽちた", "レミリアちゃんのゲーム部屋ch", "きせった", "自由すぎる女神", "A.T", "いっつみー", "ほしよみ", "no.8no.188", "いっちゃんKUNch", "ナイトフォート", "S.S", "やんだだよ0", "ABCD包囲陣", "ゆずうさぎ"],
+  title:"バイスシティのハートと、細目のわらい顔",
+  body:["この日の配信は、精霊のXPが2倍になる時間の、さいごの2時間だったんだ。ぺこらさんとフブキさんのスキンもまだショップにいたよ。", "はじまる前に、コメントの読み上げが速くなるように調整してたんだ。ありひろさんの「調整どうですか？」に、あーすさんは「良い感じ」って答えてたよ。", "とちゅうで「バイスシティのハート」っていうギフトが、いくつもとどいたんだ。イノゴク少尉さんが「バイスシティ」は有名なゲームの町の名前だって教えてくれたよ。", "「今シーズンは遮蔽物が多い所で戦うのが大事」ってキャベツロールさんが書いてたんだ。やんだだよ0さんも「立ち回り重視っぽくて楽しいかも」って言ってたよ。", "はじめて来た自由すぎる女神さんが、参加のしかたを聞いてたんだ。お4りKINGさんが「下の固定コメントに書いてるよ」って、すぐに教えてくれたよ。", "「細目のあーすさんは笑ってるとき」って声もあったんだ。K.Aさんは「もうすぐでクリスマスー」って、たのしみにしてたよ。"],
+  thanks:["K.Aさん、弥勒-ミロクさん、ひろっちchさん、イノゴク少尉さん、名無しさん、kmkr5222さん、やんだだよ0さん、ゆずうさぎさん、ジュエルのギフトありがとう！"],
+  word:"ぼくも細目でわらってみたけど、ただの眠い鹿になっちゃった。"},
  {date:'2026-12-07', v:'j-Yr-pcInRQ',
   guests:["ゆしか5892", "tirol_3266", "ありひろ", "mogぺー狸", "kmkr5222", "バギー-四皇", "キャベツロール", "のんねこ29", "イノゴク少尉", "wu.0207_egg", "ザカリスマレミリアch", "きせった", "弥勒-ミロク", "ひっしー0217", "たぬきちジンベエザメ", "メタメタのぶくん", "サラab", "ナイトフォート", "自由すぎる女神", "やんだだよ0", "超めっちゃスーパーマキマ", "お4りKING", "いっちゃんKUNch", "RHE-えに", "名無し", "ゴリ押し勢フォートナイト", "H.T", "もーりーさんさん", "美味しいお水", "K.A", "非リアの神w"],
   title:"ぺこらさんのスキンと、なぞの虎",
@@ -2260,9 +2266,9 @@ const DIARY = [
 const WD = ['SUN','MON','TUE','WED','THU','FRI','SAT'];
 // ── 配信枠（横枠）。YouTube のライブタブから拾う。タイトルに「#縦型配信」が付く枠は縦なので入れない
 const STREAMS = {
- checked:'2026-12-09 09:00',
+ checked:'2026-12-10 09:00',
  next:null,
- last:{v:'m8ztiMF0Nyg', title:'ラスト2時間！精霊XP2倍マスタリーマンデーで育てきろう｜ぺこらさん＆フブキさんスキンも 精霊配布＆ゼロビルド参加型 フォートナイト', note:'2026.12.08 配信'},
+ last:{v:'8rqmu2uzQ-0', title:'まだショップにいる！ぺこらさん＆フブキさんスキンで遊ぼう｜インフィニティ4日目 精霊配布＆ゼロビルド参加型 フォートナイト', note:'2026.12.09 配信'},
 };
 const EMBED = true; // 一般公開版では true（ページ内で再生）。非公開の下書きでは外部の埋め込みが止められるので false
 const PLAYER = v => EMBED ? `<iframe class="player" src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(v)}" title="YouTube" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>` : '';
