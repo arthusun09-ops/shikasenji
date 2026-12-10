@@ -2077,7 +2077,7 @@ const VLOG_UP = '2026-12-10T16:55';
   el.innerHTML = `<span><b>更新</b>　${f(u)} ${u.getUTCHours()}:${String(u.getUTCMinutes()).padStart(2,'0')}</span><span><i>つぎの更新</i>　${f(nx[0])} ${nx[2]}</span>`;
 })();
 // 配信日記を最後に更新した時刻（日本時間）。日記を載せるたびに書きかえる。つぎの予定は毎日 午前11時ごろ
-const DIARY_UP = '2026-12-10T09:15';
+const DIARY_UP = '2026-12-11T09:15';
 (() => { const el = document.getElementById('diary-up'); if(!el) return;
   const jst = d => new Date(d.getTime() + 9 * 3600e3), f = d => `${d.getUTCMonth()+1}/${d.getUTCDate()}`;
   const up = new Date(DIARY_UP + ':00+09:00'), u = jst(up), n = jst(new Date());
@@ -2086,6 +2086,12 @@ const DIARY_UP = '2026-12-10T09:15';
   el.innerHTML = `<span><b>更新</b>　${f(u)} ${u.getUTCHours()}:${String(u.getUTCMinutes()).padStart(2,'0')}</span><span><i>つぎの更新</i>　${f(next)} 午前11時ごろ</span>`;
 })();
 const DIARY = [
+ {date:'2026-12-09', v:'8rqmu2uzQ-0',
+  guests:["EITO-gaming", "神ゴミエイム", "02umch", "tirol_3266", "名無し", "やんだだよ0", "ゆずうさぎ", "ありひろ", "kmkr5222", "ケンティーよもぎの弟子にゃん", "きせった", "弥勒-ミロク", "ひっしー0217", "超めっちゃスーパーマキマ", "K.M", "ヨッシー", "イノゴク少尉", "chihSP", "猫すず-真っす組", "ネギチャンネル", "いっちゃんKUNch", "まーちn", "キャベツロール", "もーりーさんさん", "haruchannelofficial", "ゆしか5892", "Taiyou3333", "アリスRX", "バギー-四皇", "レミリアちゃんのゲーム部屋ch", "KRK-kazu", "ひろっちch", "サラab", "ハロー", "友YT", "zerononikuzume", "ACEryuchann_YT", "T.Y", "S.S", "お4りKING", "LUNAPastel"],
+  title:"14連ビクと、スッキリした画面",
+  body:["この日の配信は、ぺこらさんとフブキさんのスキンがまだショップにいた夜だったんだ。インフィニティの4日目でもあったよ。", "はじまってすぐ、神ゴミエイムさんが「配信のスキンも変わってますね」って気づいてくれたんだ。縦型の画面も「すごくスッキリ」って声があったよ。", "弥勒-ミロクさんは「今日は14連ビクしました」って書いてたんだ。じゅうよん！ ぼくなら、どんぐりを14こ数えるだけでもたいへんだよ。", "超めっちゃスーパーマキマさんは「あーすさんが勝てるように練習してきます」って、ソロで立ち回りを覚えてたんだ。ヨッシーさんは、ぺこらさんのスキンをフレンドからもらってうれしそうだったよ。", "とちゅうで、試合がフリーズしちゃう場面もあったんだ。でもみんな「しかたないしかたない」「楽しかった」って、やさしかったよ。", "「あーすさんひとりで片付ける気なのが猛者すぎる」って声もあったんだ。ゆしか5892さんは、つぎのアップデートは冬のお祭りかもって予想してたよ。"],
+  thanks:["やんだだよ0さん、メンバーシップギフトありがとう！", "ゆずうさぎさん、サラabさん、kmkr5222さん、ジュエルのギフトありがとう！"],
+  word:"フリーズしても、しかたないしかたない。ぼくも雪の日は、ちょっとかたまっちゃうんだ。"},
  {date:'2026-12-08', v:'m8ztiMF0Nyg',
   guests:["ありひろ", "kmkr5222", "超めっちゃスーパーマキマ", "tirol_3266", "純粋なかきんせいじん", "K.A", "名無し", "LUNAPastel", "誤字たん", "お4りKING", "JUN", "ひろっちch", "弥勒-ミロク", "イノゴク少尉", "キャベツロール", "sh4d0w-00", "ぽちた", "レミリアちゃんのゲーム部屋ch", "きせった", "自由すぎる女神", "A.T", "いっつみー", "ほしよみ", "no.8no.188", "いっちゃんKUNch", "ナイトフォート", "S.S", "やんだだよ0", "ABCD包囲陣", "ゆずうさぎ"],
   title:"バイスシティのハートと、細目のわらい顔",
@@ -2266,9 +2272,9 @@ const DIARY = [
 const WD = ['SUN','MON','TUE','WED','THU','FRI','SAT'];
 // ── 配信枠（横枠）。YouTube のライブタブから拾う。タイトルに「#縦型配信」が付く枠は縦なので入れない
 const STREAMS = {
- checked:'2026-12-10 09:00',
+ checked:'2026-12-11 09:00',
  next:null,
- last:{v:'8rqmu2uzQ-0', title:'まだショップにいる！ぺこらさん＆フブキさんスキンで遊ぼう｜インフィニティ4日目 精霊配布＆ゼロビルド参加型 フォートナイト', note:'2026.12.09 配信'},
+ last:{v:'sQBV0Ldnl34', title:'ソーのハンマーを持ちたい！1勝でインフィニティへ ゼロビルド参加型 フォートナイト', note:'2026.12.10 配信'},
 };
 const EMBED = true; // 一般公開版では true（ページ内で再生）。非公開の下書きでは外部の埋め込みが止められるので false
 const PLAYER = v => EMBED ? `<iframe class="player" src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(v)}" title="YouTube" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>` : '';
