@@ -2077,7 +2077,7 @@ const VLOG_UP = '2026-12-11T16:55';
   el.innerHTML = `<span><b>更新</b>　${f(u)} ${u.getUTCHours()}:${String(u.getUTCMinutes()).padStart(2,'0')}</span><span><i>つぎの更新</i>　${f(nx[0])} ${nx[2]}</span>`;
 })();
 // 配信日記を最後に更新した時刻（日本時間）。日記を載せるたびに書きかえる。つぎの予定は毎日 午前11時ごろ
-const DIARY_UP = '2026-12-11T09:15';
+const DIARY_UP = '2026-12-12T09:10';
 (() => { const el = document.getElementById('diary-up'); if(!el) return;
   const jst = d => new Date(d.getTime() + 9 * 3600e3), f = d => `${d.getUTCMonth()+1}/${d.getUTCDate()}`;
   const up = new Date(DIARY_UP + ':00+09:00'), u = jst(up), n = jst(new Date());
@@ -2086,6 +2086,12 @@ const DIARY_UP = '2026-12-11T09:15';
   el.innerHTML = `<span><b>更新</b>　${f(u)} ${u.getUTCHours()}:${String(u.getUTCMinutes()).padStart(2,'0')}</span><span><i>つぎの更新</i>　${f(next)} 午前11時ごろ</span>`;
 })();
 const DIARY = [
+ {date:'2026-12-10', v:'sQBV0Ldnl34',
+  guests:["ありひろ", "バギー-四皇", "kmkr5222", "ままこうた", "tirol_3266", "レミリアちゃんのゲーム部屋ch", "NISMO乗り", "弥勒-ミロク", "いっちゃんKUNch", "イノゴク少尉", "ナイトフォート", "名無し", "haruchannelofficial", "もーりーさんさん", "no.8no.188", "アニモ君", "ケンティーよもぎの弟子にゃん", "なっちゃんnatsu2008", "madokatakaba1507", "プリズム", "ひっしー0217", "ネギチャンネル", "H.T", "猫すず-真っす組", "キャベツロール", "お4りKING", "超めっちゃスーパーマキマ", "織田信長67", "ヒナタ", "koevh5", "ガフ2papa4351", "wu.0207_egg", "ひろっちch"],
+  title:"イカの精霊と、ぶんぶんちゃっ",
+  body:["この日の配信は、ソーのハンマーを持ちたくて、1勝でインフィニティをめざした夜だったんだ。横と縦で33人が来てくれたよ。", "はじまってすぐ、kmkr5222さんと弥勒-ミロクさんが、イカみたいな精霊のうわさを教えてくれたんだ。まだめったに出ないらしいよ。", "名無しさんは「ぶんぶんちゃっ」って、ずっとリズムで応援してくれてたんだ。DMRの弾は「シャーペンの芯くらい細いのかも」って言ってたよ。", "もーりーさんさんは「今のシーズンは猛者が多い」って書いてたんだ。それでも「頑張れ〜」って言ってから、おやすみしてたよ。", "はじめて来たプリズムさんは、弟さんとSwitchを分けっこしてるんだって。弟さんが寝たら、つぎの参加型のために練習するって言ってたよ。", "キャベツロールさんは、残業のあとにお風呂から見てくれてたんだ。とちゅうでヒナタさんが「しかいる」って、ぼくに気づいてくれたよ。", "さいごはあーすさんが「みなさん今日もありがとうございましたーー」ってあいさつしてたんだ。ぼくもいっしょに、おやすみって言ったよ。"],
+  thanks:[],
+  word:"見つかっちゃった。ぼく、かくれんぼは角でバレるんだよね。"},
  {date:'2026-12-09', v:'8rqmu2uzQ-0',
   guests:["EITO-gaming", "神ゴミエイム", "02umch", "tirol_3266", "名無し", "やんだだよ0", "ゆずうさぎ", "ありひろ", "kmkr5222", "ケンティーよもぎの弟子にゃん", "きせった", "弥勒-ミロク", "ひっしー0217", "超めっちゃスーパーマキマ", "K.M", "ヨッシー", "イノゴク少尉", "chihSP", "猫すず-真っす組", "ネギチャンネル", "いっちゃんKUNch", "まーちn", "キャベツロール", "もーりーさんさん", "haruchannelofficial", "ゆしか5892", "Taiyou3333", "アリスRX", "バギー-四皇", "レミリアちゃんのゲーム部屋ch", "KRK-kazu", "ひろっちch", "サラab", "ハロー", "友YT", "zerononikuzume", "ACEryuchann_YT", "T.Y", "S.S", "お4りKING", "LUNAPastel"],
   title:"14連ビクと、スッキリした画面",
@@ -2272,9 +2278,9 @@ const DIARY = [
 const WD = ['SUN','MON','TUE','WED','THU','FRI','SAT'];
 // ── 配信枠（横枠）。YouTube のライブタブから拾う。タイトルに「#縦型配信」が付く枠は縦なので入れない
 const STREAMS = {
- checked:'2026-12-11 09:00',
- next:null,
- last:{v:'sQBV0Ldnl34', title:'ソーのハンマーを持ちたい！1勝でインフィニティへ ゼロビルド参加型 フォートナイト', note:'2026.12.10 配信'},
+ checked:'2026-12-12 09:00',
+ next:{v:'HIjQXSbyZIg', title:'ポーが来る!? カンフー・パンダ参戦の土曜朝 ゼロビルド参加型 フォートナイト'},
+ last:{v:'6KCHRwN1dvc', title:'FF7コラボ発表！セフィロスが島に来る ゼロビルド参加型 フォートナイト', note:'2026.12.11 配信'},
 };
 const EMBED = true; // 一般公開版では true（ページ内で再生）。非公開の下書きでは外部の埋め込みが止められるので false
 const PLAYER = v => EMBED ? `<iframe class="player" src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(v)}" title="YouTube" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>` : '';
