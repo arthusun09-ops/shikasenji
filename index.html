@@ -2077,7 +2077,7 @@ const VLOG_UP = '2026-12-12T16:50';
   el.innerHTML = `<span><b>更新</b>　${f(u)} ${u.getUTCHours()}:${String(u.getUTCMinutes()).padStart(2,'0')}</span><span><i>つぎの更新</i>　${f(nx[0])} ${nx[2]}</span>`;
 })();
 // 配信日記を最後に更新した時刻（日本時間）。日記を載せるたびに書きかえる。つぎの予定は毎日 午前11時ごろ
-const DIARY_UP = '2026-12-12T09:10';
+const DIARY_UP = '2026-12-13T09:10';
 (() => { const el = document.getElementById('diary-up'); if(!el) return;
   const jst = d => new Date(d.getTime() + 9 * 3600e3), f = d => `${d.getUTCMonth()+1}/${d.getUTCDate()}`;
   const up = new Date(DIARY_UP + ':00+09:00'), u = jst(up), n = jst(new Date());
@@ -2086,6 +2086,12 @@ const DIARY_UP = '2026-12-12T09:10';
   el.innerHTML = `<span><b>更新</b>　${f(u)} ${u.getUTCHours()}:${String(u.getUTCMinutes()).padStart(2,'0')}</span><span><i>つぎの更新</i>　${f(next)} 午前11時ごろ</span>`;
 })();
 const DIARY = [
+ {date:'2026-12-11', v:'6KCHRwN1dvc',
+  guests:["竹野郎的な奴が恋に落ちる", "晴太朗", "kmkr5222", "tirol_3266", "haruchannelofficial", "ままこうた", "ツクヨミ", "ありひろ", "バギー-四皇", "名無し", "A.T", "配信を見守り隊ウミネコ", "まーちn", "猫すず-真っす組", "Paulo-Venne_パウロ", "ゆしか5892", "ネコウミ", "らいみさん好きな人ゆきん部", "ハロー", "もーりーさんさん", "ひろっちch", "超めっちゃスーパーマキマ", "ひっしー0217", "ruki_たいやきたべたい", "いっちゃんKUNch", "お4りKING", "イノゴク少尉", "キャベツロール", "JUN", "プリズム", "koevh5", "まるたな", "メタメタのぶくん", "さかなちゃんch"],
+  title:"セフィロスの知らせと、インフィニティレベルくらべ",
+  body:["この日の配信は、FF7のコラボが発表された夜だったんだ。セフィロスが島に来るんだって。横と縦で34人が来てくれたよ。", "ゆしか5892さんは「全キャラ気になる」って、ずっとわくわくしてたんだ。バスターソードといっしょに、マサムネも来ないかなって言ってたよ。", "はじめましての Paulo-Venne_パウロさんは、配信の画面やエフェクトを「すごく可愛い」ってほめてくれたんだ。ぼくもうれしくて、しっぽがゆれたよ。", "とちゅうで、みんなのインフィニティレベルくらべになったんだ。晴太朗さんは1、ゆしか5892さんは3、らいみさん好きな人ゆきん部さんは5だったよ。", "ゆしか5892さんは、来週はウィンターフェスタのアプデかもって教えてくれたんだ。去年のプレゼントはハムスターの「友さん」だったんだって。", "プリズムさんは「昨日に続いてまた来たよ」って書いてたんだ。キャベツロールさんは、飲み会のあとに来てくれたよ。"],
+  thanks:[],
+  word:"ぼくのインフィニティレベルは、たぶん鹿せんべい3枚ぶんだよ。"},
  {date:'2026-12-10', v:'sQBV0Ldnl34',
   guests:["ありひろ", "バギー-四皇", "kmkr5222", "ままこうた", "tirol_3266", "レミリアちゃんのゲーム部屋ch", "NISMO乗り", "弥勒-ミロク", "いっちゃんKUNch", "イノゴク少尉", "ナイトフォート", "名無し", "haruchannelofficial", "もーりーさんさん", "no.8no.188", "アニモ君", "ケンティーよもぎの弟子にゃん", "なっちゃんnatsu2008", "madokatakaba1507", "プリズム", "ひっしー0217", "ネギチャンネル", "H.T", "猫すず-真っす組", "キャベツロール", "お4りKING", "超めっちゃスーパーマキマ", "織田信長67", "ヒナタ", "koevh5", "ガフ2papa4351", "wu.0207_egg", "ひろっちch"],
   title:"イカの精霊と、ぶんぶんちゃっ",
@@ -2278,9 +2284,9 @@ const DIARY = [
 const WD = ['SUN','MON','TUE','WED','THU','FRI','SAT'];
 // ── 配信枠（横枠）。YouTube のライブタブから拾う。タイトルに「#縦型配信」が付く枠は縦なので入れない
 const STREAMS = {
- checked:'2026-12-12 09:00',
- next:{v:'HIjQXSbyZIg', title:'ポーが来る!? カンフー・パンダ参戦の土曜朝 ゼロビルド参加型 フォートナイト'},
- last:{v:'6KCHRwN1dvc', title:'FF7コラボ発表！セフィロスが島に来る ゼロビルド参加型 フォートナイト', note:'2026.12.11 配信'},
+ checked:'2026-12-13 09:00',
+ next:{v:'j5TDJpWW-d4', title:'超激レア フィンの精霊ゲット!? インフィニティ・アワー ゼロビルド参加型 フォートナイト'},
+ last:{v:'cBfBgu5po0Y', title:'あの精霊4体が復活!? 明日はインフィニティ・アワー ゼロビルド参加型 フォートナイト', note:'2026.12.12 配信'},
 };
 const EMBED = true; // 一般公開版では true（ページ内で再生）。非公開の下書きでは外部の埋め込みが止められるので false
 const PLAYER = v => EMBED ? `<iframe class="player" src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(v)}" title="YouTube" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>` : '';
