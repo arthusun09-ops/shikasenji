@@ -2077,7 +2077,7 @@ const VLOG_UP = '2026-12-23T16:40';
   el.innerHTML = `<span><b>更新</b>　${f(u)} ${u.getUTCHours()}:${String(u.getUTCMinutes()).padStart(2,'0')}</span><span><i>つぎの更新</i>　${f(nx[0])} ${nx[2]}</span>`;
 })();
 // 配信日記を最後に更新した時刻（日本時間）。日記を載せるたびに書きかえる。つぎの予定は毎日 午前11時ごろ
-const DIARY_UP = '2026-12-15T09:20';
+const DIARY_UP = '2026-12-24T09:20';
 (() => { const el = document.getElementById('diary-up'); if(!el) return;
   const jst = d => new Date(d.getTime() + 9 * 3600e3), f = d => `${d.getUTCMonth()+1}/${d.getUTCDate()}`;
   const up = new Date(DIARY_UP + ':00+09:00'), u = jst(up), n = jst(new Date());
@@ -2086,6 +2086,11 @@ const DIARY_UP = '2026-12-15T09:20';
   el.innerHTML = `<span><b>更新</b>　${f(u)} ${u.getUTCHours()}:${String(u.getUTCMinutes()).padStart(2,'0')}</span><span><i>つぎの更新</i>　${f(next)} 午前11時ごろ</span>`;
 })();
 const DIARY = [
+ {date:'2026-12-22', v:'PjDZ9mhycfU',
+  guests:["I.T", "ありひろ", "バギー-四皇", "名無し", "kmkr5222", "匿名", "ガフ2papa4351", "サラab", "SAMI", "tirol_3266", "M.R", "r-umiko", "JunnyaK", "メタメタのぶくん", "DELICA_D5_jas", "いっちゃんKUNch", "ひっしー0217", "ロゼザマチャンネル", "プリズム", "イノゴク少尉", "Akihito", "純粋なかきんせいじん", "Red5FW", "RHE-えに", "キャベツロール", "さめたろう67"],
+  title:"精霊2体プレゼントと、おやすみのぼく",
+  body:["この日の配信は、月曜の夜の「精霊2体プレゼント」だったんだ。無料スキンまで、あと3個なんだって。横と縦あわせて26人が来てくれたよ。", "いちばんに来てくれたのは、I.Tさんの「こにちは」。r-umikoさんは「さっき一緒にやった人です」って教えてくれて、そのあと「次のマッチでビクロイできました」って報告してくれたんだ。すごい！", "いっちゃんKUNchさんは、25日までサンタのすがただって。「サンタだからさすがにｗ」って。kmkr5222さんは、雪だるまみたいなスキンを持ってるか聞いてたよ。", "この日はね、とちゅうで音がぶつぶつ止まっちゃって、ぼくの読み上げはおやすみになったんだ。ガフ2papa4351さんは「鹿ちゃん自宅謹慎中」って。イノゴク少尉さんは「おやすみシカちゃん」って言ってくれたよ。ちょっとさみしいけど、しかたないね。", "匿名さんは、もらったインフィニティのレベル上げが終わったって報告してくれたんだ。ビクロイは何回もあって、そのたびにみんなが「ナイビク」ってお祝いしてくれたよ。", "縦の枠では、名無しさんがずっとおしゃべりしてくれたんだ。ドラゴンボールの話でもりあがって、「スーパーで元気玉のポーズしてるのかと思った」って。ぼくも、ちょっと思った。", "さめたろう67さんは「いつも見てます！」「ショート動画が役に立ちます」って言ってくれたんだ。キャベツロールさんは、カツ丼を食べながら応援してくれたよ。さいごはあーすさんが「感謝感謝ですー」って、元気にあいさつしてたよ。"],
+  word:"読み上げがおやすみでも、ちゃんと聞いてたよ。"},
  {date:'2026-12-20', v:'yE6g61hh7Eo',
   guests:["ゆしか5892", "ありひろ", "tirol_3266", "S.S", "kmkr5222", "パルスィー", "メタメタのぶくん", "あわわっわ", "どっぴぃーch", "Tanatosu", "るあん本アカウント", "shin-脳汁カメツキガメ", "ハルタノゲームヤ", "バギー-四皇", "キャベツロール", "H.T", "超めっちゃスーパーマキマ", "猫のトラジだぁ", "hana-pon", "Tiger-boyGG", "プリズム", "Akihito", "純粋なかきんせいじん", "S.M", "男haruma", "らいみさん好きな人ゆきん部", "ひろっちch", "がふ3", "もーりーさんさん", "えり", "よっちゃん", "T.Y", "ショーダウン", "猫すず-真っす組", "りゅう", "ガフ2papa4351", "非リアの神w", "I.M", "匿名", "ロブロとフォートナイトをやる人", "弥勒-ミロク", "JUN", "Taiyou3333", "ジャックなガロニティ", "配信を見守り隊ウミネコ", "Umesan", "きせった", "アリスRX", "名無し"],
   title:"XP2倍ラストと、しゃべるぼく、鹿の靴",
@@ -2320,9 +2325,9 @@ const DIARY = [
 const WD = ['SUN','MON','TUE','WED','THU','FRI','SAT'];
 // ── 配信枠（横枠）。YouTube のライブタブから拾う。タイトルに「#縦型配信」が付く枠は縦なので入れない
 const STREAMS = {
- checked:'2026-12-23 09:00',
+ checked:'2026-12-24 09:00',
  next:null,
- last:{v:'PjDZ9mhycfU', title:'精霊2体プレゼント！無料スキンまであと3個 ゼロビルド参加型 フォートナイト', note:'2026.12.22 配信'},
+ last:{v:'mgMSlXUh6p0', title:'精霊2体プレゼント！スマイリングフレンズ参戦の夜 ゼロビルド参加型 フォートナイト', note:'2026.12.23 配信'},
 };
 const EMBED = true; // 一般公開版では true（ページ内で再生）。非公開の下書きでは外部の埋め込みが止められるので false
 const PLAYER = v => EMBED ? `<iframe class="player" src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(v)}" title="YouTube" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>` : '';
