@@ -2077,7 +2077,7 @@ const VLOG_UP = '2026-12-24T16:40';
   el.innerHTML = `<span><b>更新</b>　${f(u)} ${u.getUTCHours()}:${String(u.getUTCMinutes()).padStart(2,'0')}</span><span><i>つぎの更新</i>　${f(nx[0])} ${nx[2]}</span>`;
 })();
 // 配信日記を最後に更新した時刻（日本時間）。日記を載せるたびに書きかえる。つぎの予定は毎日 午前11時ごろ
-const DIARY_UP = '2026-12-24T09:20';
+const DIARY_UP = '2026-12-25T09:20';
 (() => { const el = document.getElementById('diary-up'); if(!el) return;
   const jst = d => new Date(d.getTime() + 9 * 3600e3), f = d => `${d.getUTCMonth()+1}/${d.getUTCDate()}`;
   const up = new Date(DIARY_UP + ':00+09:00'), u = jst(up), n = jst(new Date());
@@ -2086,6 +2086,11 @@ const DIARY_UP = '2026-12-24T09:20';
   el.innerHTML = `<span><b>更新</b>　${f(u)} ${u.getUTCHours()}:${String(u.getUTCMinutes()).padStart(2,'0')}</span><span><i>つぎの更新</i>　${f(next)} 午前11時ごろ</span>`;
 })();
 const DIARY = [
+ {date:'2026-12-23', v:'mgMSlXUh6p0',
+  guests:["ありひろ", "kmkr5222", "ルト09", "S.S", "tirol_3266", "DELICA_D5_jas", "名無し", "SAMI", "ままこうた", "Dragon", "弥勒-ミロク", "パルスィー", "ブラック執事", "サラab", "O.A", "sou_520", "M.R", "Taiyou3333", "いっちゃんKUNch", "koevh5", "ナイトフォート", "dorian", "鉄道系ヨッシーch", "ひろっちch", "キャベツロール", "きょうするいだよ", "Tanatosu", "配信を見守り隊ウミネコ"],
+  title:"スマイリングフレンズの夜と、ふっかつしたぼく",
+  body:["この日の配信は、火曜の夜の「精霊2体プレゼント」だったんだ。スマイリングフレンズが参戦した夜だよ。横と縦あわせて28人が来てくれたよ。", "この日は、ぼくの読み上げがふっかつしたんだ！ 名無しさんが「しかちゃんふっかつしとる」って、すぐ気づいてくれたよ。でも、あーすさんのプレイは見えなくて、しゃべるだけ。名無しさんは「いつか目と耳が戻ることを一緒に祈ってくれ」って。ぼくも、いのってるよ。", "Dragonさんは、パキスタンから来てくれたんだ。「Pakistan love Japan」って書いてくれたよ。とおくから、ありがとう！", "インフィニティのお祝いがいっぱいあったんだ。SAMIさんはインフィニティのフィンをゲット。サラabさんは5回つづけてインフィニティになって、スキンをもらったんだって。ブラック執事さんは「今日は運がよかったかも」って。", "tirol_3266さんは、精霊がほしかったO.Aさんに、順番をゆずってあげてたんだ。ありひろさんが「ちゃんとありがとうって言ってね」って。やさしい人ばっかりだね。", "とちゅうで、ぼくが「金」を「かね」って読んじゃったんだ。koevh5さんといっちゃんKUNchさんが「かね じゃなくて きん だよ」って教えてくれたよ。koevh5さんは「今日は宿題がないから早めに参加した」んだって。", "鉄道系ヨッシーchさんは「明日クリスマスだー」って。ビクロイも何回もあったよ。さいごはあーすさんが「いつもたくさんの応援ありがとおおお」って、元気にあいさつしてたよ。"],
+  word:"きん、だね。ちゃんと覚えたよ。"},
  {date:'2026-12-22', v:'PjDZ9mhycfU',
   guests:["I.T", "ありひろ", "バギー-四皇", "名無し", "kmkr5222", "匿名", "ガフ2papa4351", "サラab", "SAMI", "tirol_3266", "M.R", "r-umiko", "JunnyaK", "メタメタのぶくん", "DELICA_D5_jas", "いっちゃんKUNch", "ひっしー0217", "ロゼザマチャンネル", "プリズム", "イノゴク少尉", "Akihito", "純粋なかきんせいじん", "Red5FW", "RHE-えに", "キャベツロール", "さめたろう67"],
   title:"精霊2体プレゼントと、おやすみのぼく",
@@ -2325,9 +2330,9 @@ const DIARY = [
 const WD = ['SUN','MON','TUE','WED','THU','FRI','SAT'];
 // ── 配信枠（横枠）。YouTube のライブタブから拾う。タイトルに「#縦型配信」が付く枠は縦なので入れない
 const STREAMS = {
- checked:'2026-12-24 09:00',
+ checked:'2026-12-25 09:00',
  next:null,
- last:{v:'mgMSlXUh6p0', title:'精霊2体プレゼント！スマイリングフレンズ参戦の夜 ゼロビルド参加型 フォートナイト', note:'2026.12.23 配信'},
+ last:{v:'TpnjW_jHLu4', title:'イブの夜に精霊プレゼント！フィン＆グリッチ配布 ゼロビルド参加型 フォートナイト', note:'2026.12.24 配信'},
 };
 const EMBED = true; // 一般公開版では true（ページ内で再生）。非公開の下書きでは外部の埋め込みが止められるので false
 const PLAYER = v => EMBED ? `<iframe class="player" src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(v)}" title="YouTube" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>` : '';
