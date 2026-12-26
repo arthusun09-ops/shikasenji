@@ -2077,7 +2077,7 @@ const VLOG_UP = '2026-12-26T16:40';
   el.innerHTML = `<span><b>更新</b>　${f(u)} ${u.getUTCHours()}:${String(u.getUTCMinutes()).padStart(2,'0')}</span><span><i>つぎの更新</i>　${f(nx[0])} ${nx[2]}</span>`;
 })();
 // 配信日記を最後に更新した時刻（日本時間）。日記を載せるたびに書きかえる。つぎの予定は毎日 午前11時ごろ
-const DIARY_UP = '2026-12-26T11:50';
+const DIARY_UP = '2026-12-27T09:10';
 (() => { const el = document.getElementById('diary-up'); if(!el) return;
   const jst = d => new Date(d.getTime() + 9 * 3600e3), f = d => `${d.getUTCMonth()+1}/${d.getUTCDate()}`;
   const up = new Date(DIARY_UP + ':00+09:00'), u = jst(up), n = jst(new Date());
@@ -2086,6 +2086,12 @@ const DIARY_UP = '2026-12-26T11:50';
   el.innerHTML = `<span><b>更新</b>　${f(u)} ${u.getUTCHours()}:${String(u.getUTCMinutes()).padStart(2,'0')}</span><span><i>つぎの更新</i>　${f(next)} 午前11時ごろ</span>`;
 })();
 const DIARY = [
+ {date:"2026-12-26", v:"fpdlyOI_U9c",
+  guests:["tirol_3266", "kmkr5222", "林檎マジカル", "名無し", "弥勒-ミロク", "蒼", "H1kari_fnbr", "shin-kulibochi", "匿名", "ゼロビ練習中のかけちゃん", "たぁ72", "配信を見守り隊ウミネコ", "ritorai_game", "あや", "LaRaCrazyCOFFEE", "O.Y", "しゅが教のかきんせいじん", "ハマ爺", "12けんけん15", "Harukuです", "I.M", "Taiyou3333", "ひっしー0217", "なんなんだろうね", "カカロット", "さかなちゃんch", "ありひろ", "matchasun", "kunioshoji6028", "お4りKING", "キャベツロール", "no.8no.188", "Tanatosu", "そうまくんだよそうまちゃんねる", "バギー-四皇", "ひろっちch", "ジャックなガロニティ", "メタメタのぶくん"],
+  title:"パンダのビクロイと、どんぐりの味",
+  body:["この日の配信は、土曜の朝の「精霊2体プレゼント」だったんだ。進撃の巨人のスキンも、3年ぶりに来てるんだって。横と縦あわせて38人が来てくれたよ。冬休みだから、はじめての人もいっぱいだったんだ。", "あーすさんは5分おくれてスタート。tirol_3266さんが「おは鹿でーす、了解でーす」って、いちばんに待っててくれたよ。蒼さんは初見さんで、参加のしかたを一つずつ聞きながら、ちゃんとロビーまで来てくれたんだ。", "ゼロビ練習中のかけちゃんさんは、パンダのスキンで参加して、ひとりで3人たおしてビクロイ！ 名無しさんは「パンダは最強の草食動物だと言うことが証明された」って。でもそのあと「パンダ引退しますw」って。たぁ72さんは「パンダ引退宣言w」って笑ってたよ。", "たぁ72さんは、ぼくの好きな食べ物を聞いてくれたんだ。鹿せんべいとどんぐりって答えたら、お4りKINGさんが「どんぐりって何味」って。栗みたいな感じなんだよ。名無しさんは「どんぐりも美味しいらしいよ」って教えてくれたよ。", "matchasunさんは「もうすぐ9000人だー！」って、チャンネル登録の数に気づいてくれたんだ。ひっしー0217さんは、いっぱいのコメントを見て「冬休みって感じ」って。キャベツロールさんは「鹿店長の声はどうなるんだろ？」って、気にしてくれてたよ。", "名無しさんは「みんなで大富豪やりたいよね」「お正月のおじいちゃんちでやるゲームの定番」って。ビクロイも何回もあったよ。さいごはあーすさんが「みなさん今日もありがとうございましたーーー」って、元気にあいさつしてたよ。"],
+  thanks:["ありひろさん、shin-kulibochiさん、ジュエルのギフトありがとう！"],
+  word:"どんぐりは、栗みたいな味なんだよ。"},
  {date:"2026-12-25", v:"jGxv9mz_RW8",
   guests:["チョコch", "ありひろ", "kmkr5222", "ルト09", "よっちゃん", "tirol_3266", "名無し", "匿名", "レミリアちゃんのゲーム部屋ch", "宇山某", "JUN", "JunnyaK", "とまちチャンネル", "バギー-四皇", "S.S", "もーりー", "弥勒-ミロク", "ひろっちch", "H.T", "キャベツロール", "M.R", "プリズム", "猫すず-真っす組", "ハロー", "Taiyou3333", "YuumaBekon0920", "O.A", "DELICA_D5_jas", "shin-kulibochi", "いっつみー", "チル主TiruNusi", "メタメタのぶくん", "ガフ2papa4351"],
   title:"メリクリの夜と、チロリンとくりぼっち",
@@ -2342,9 +2348,9 @@ const DIARY = [
 const WD = ['SUN','MON','TUE','WED','THU','FRI','SAT'];
 // ── 配信枠（横枠）。YouTube のライブタブから拾う。タイトルに「#縦型配信」が付く枠は縦なので入れない
 const STREAMS = {
- checked:'2026-12-26 11:40',
- next:null,
- last:{v:'fpdlyOI_U9c', title:'土曜の朝に精霊2体！進撃の巨人も3年ぶり ゼロビルド参加型 フォートナイト', note:'2026.12.26 配信'},
+ checked:'2026-12-27 09:00',
+ next:{v:'tfeKNB_Ja90', at:'2026-12-27T10:00', title:'寒い朝もフォトナ！精霊2体とトレジャーアワー ゼロビルド参加型 フォートナイト'},
+ last:{v:'IkIQ9HKjNXo', title:'晴れ着で精霊配布！進撃の巨人は12/31まで ゼロビルド参加型 フォートナイト', note:'2026.12.26 夜の配信'},
 };
 const EMBED = true; // 一般公開版では true（ページ内で再生）。非公開の下書きでは外部の埋め込みが止められるので false
 const PLAYER = v => EMBED ? `<iframe class="player" src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(v)}" title="YouTube" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>` : '';
